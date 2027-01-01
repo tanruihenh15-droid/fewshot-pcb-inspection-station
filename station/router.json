@@ -1,0 +1,17 @@
+{
+  "_note": "Which product is on the rig -> which export inspects it. Paths resolve against THIS file's folder, so keep it at the top of ~/yolo_project next to the exports. An export that does not exist yet is fine here: build it on the day (the web Enrol tab, or rebuild_bank.py --router) and put its folder name in. weights is the ONNX and not the HEF deliberately - measured 2026-12-13, see PI_SETUP.md 2.9.",
+  "weights": "router/board2_yolo.onnx",
+  "conf": 0.5,
+  "min_box_frac": 0.02,
+  "products": {
+    "custom_board": {
+      "label": "Custom Board_1",
+      "export": "pi_export_wrn_L5"
+    },
+    "d1_r32": {
+      "label": "WeMos D1 R32 (ESP32)",
+      "export": "esp32/pi_export_d1r32"
+    }
+  },
+  "max_box_frac": 0.92
+}

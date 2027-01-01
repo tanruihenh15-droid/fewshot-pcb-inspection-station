@@ -1,0 +1,8 @@
+*.onnx
+*.hef
+*.engine
+*.pt
+*.npz
+pi_export*/
+__pycache__/
+.ipynb_checkpoints/

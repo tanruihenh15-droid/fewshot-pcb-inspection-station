@@ -1,0 +1,6 @@
+,DINOv3-S/16,EfficientNet-B4,WRN50-2 l3,boards
+Missing resistor,64,64,64,64
+Missing IC,56,56,56,56
+Reversed IC,77,61,72,77
+Extra resistor,62,62,62,62
+Hair,76,39,40,76

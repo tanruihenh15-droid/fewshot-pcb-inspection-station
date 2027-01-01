@@ -1,0 +1,17 @@
+category,no_rotation,with_rotation
+bottle,0.9997,0.9999
+cable,0.9766,0.9517
+capsule,0.9506,0.9633
+carpet,1.0,0.9992
+grid,0.9964,0.9922
+hazelnut,0.9935,0.9992
+leather,1.0,1.0
+metal_nut,0.9989,0.9983
+pill,0.9769,0.9757
+screw,0.6911,0.8818
+tile,0.9968,0.998
+toothbrush,0.9991,1.0
+transistor,0.9049,0.8908
+wood,0.9898,0.9885
+zipper,0.9814,0.9857
+MEAN,0.9637,0.9749

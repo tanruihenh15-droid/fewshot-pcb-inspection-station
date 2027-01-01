@@ -1,0 +1,9 @@
+configuration,bank,Unseen normals OK (of 25),R (0402) (of 10),C (tantalum) (of 10),222 (of 10),M7 (of 10),TR (of 10),Foreign objects (of 10),s/board
+"WRN50 768, original",ref5a,24,0,0,0,0,0,10,1.7
+"WRN50 768, original",ref5b,25,0,0,0,0,0,10,1.7
+"DINOv3 768, original",ref5a,21,0,4,0,10,7,7,6.2
+"DINOv3 768, original",ref5b,22,0,3,0,10,10,7,6.2
+WRN50 2x2 tiles + presence,ref5a,25,10,10,10,10,10,10,3.8
+WRN50 2x2 tiles + presence,ref5b,24,10,6,10,10,10,10,3.8
+DINOv3 768 + smoothing + presence,ref5a,24,10,10,10,10,10,7,5.3
+DINOv3 768 + smoothing + presence,ref5b,24,10,10,10,10,10,7,5.3

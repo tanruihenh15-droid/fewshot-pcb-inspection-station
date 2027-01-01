@@ -1,0 +1,4 @@
+backbone,TP,FN,FP,TN,I-AUROC,Accuracy,Precision,Recall,Specificity,F1-score
+DINOv3-S/16 (CPU fp32),335,0,16,87,0.983,0.9635,0.9544,1.0,0.8447,0.9767
+EfficientNet-B4 (CPU int8),300,35,7,96,0.969,0.9041,0.9772,0.8955,0.932,0.9346
+WRN50-2 l3 (Hailo-8 int8),295,40,21,82,0.917,0.8607,0.9335,0.8806,0.7961,0.9063

@@ -1,0 +1,8 @@
+,PCB1,PCB2,PCB3,PCB4,Mean
+"Positional registered, DINOv3",0.998,0.991,0.994,0.983,0.992
+"Global, DINOv3",0.993,0.983,0.986,0.969,0.983
+"Positional raw, DINOv3",0.991,0.982,0.988,0.965,0.982
+"Global, WRN50",0.991,0.972,0.987,0.983,0.983
+"Positional registered, WRN50",0.989,0.965,0.981,0.966,0.975
+PatchCore (WRN50),0.993,0.98,0.982,0.972,0.982
+PA-PatchCore (WRN50),0.992,0.979,0.981,0.969,0.98
