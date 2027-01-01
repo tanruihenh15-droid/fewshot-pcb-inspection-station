@@ -1,9 +1,9 @@
-configuration,bank,Unseen normals OK (of 25),R (0402) (of 10),C (tantalum) (of 10),222 (of 10),M7 (of 10),TR (of 10),Foreign objects (of 10),s/board
-"WRN50 768, original",ref5a,24,0,0,0,0,0,10,1.7
-"WRN50 768, original",ref5b,25,0,0,0,0,0,10,1.7
-"DINOv3 768, original",ref5a,21,0,4,0,10,7,7,6.2
-"DINOv3 768, original",ref5b,22,0,3,0,10,10,7,6.2
-WRN50 2x2 tiles + presence,ref5a,25,10,10,10,10,10,10,3.8
-WRN50 2x2 tiles + presence,ref5b,24,10,6,10,10,10,10,3.8
-DINOv3 768 + smoothing + presence,ref5a,24,10,10,10,10,10,7,5.3
-DINOv3 768 + smoothing + presence,ref5b,24,10,10,10,10,10,7,5.3
+configuration,bank,Unseen normals OK (of 50),R (0402) (of 20),C (tantalum) (of 20),222 (of 20),M7 (of 20),TR (of 20),Foreign objects (of 20),s/board
+"WRN50 768, original",ref5a,48,0,0,0,0,0,20,1.7
+"WRN50 768, original",ref5b,50,0,0,0,0,0,20,1.7
+"DINOv3 768, original",ref5a,42,0,8,0,20,20,14,6.2
+"DINOv3 768, original",ref5b,44,0,6,0,20,20,20,6.2
+WRN50 2x2 tiles + presence,ref5a,50,20,18,20,20,20,20,3.8
+WRN50 2x2 tiles + presence,ref5b,50,13,15,20,20,20,20,3.8
+DINOv3 768 + smoothing + presence,ref5a,49,20,20,20,20,20,18,5.3
+DINOv3 768 + smoothing + presence,ref5b,49,20,20,20,20,20,20,5.3
